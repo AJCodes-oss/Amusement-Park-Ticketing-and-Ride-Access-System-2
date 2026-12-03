@@ -397,11 +397,11 @@ Mikayan was developed by [Team name] from Section [Section] as part of the [Cour
 
 #### Team Members and Roles
 
-1. **[Member 1 name]**
-2. **[Member 2 name]**
-3. **[Member 3 name]**
-4. **[Member 4 name]**
-5. **[Member 5 name]**
+1. **[ALvin John N. Cabilando]**
+2. **[Cris Benjamin G. Landa]**
+3. **[Angelica B. Marasigan]**
+4. **[Ashley A. Arceo]**
+5. **[Samuel John D. Retiro]**
 
 See [Team Members and Roles](#team-members-and-roles) for the team’s responsibilities.
 
