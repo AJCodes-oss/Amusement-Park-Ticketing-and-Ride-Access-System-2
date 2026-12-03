@@ -151,11 +151,11 @@ Screenshots/
 
 | Team Member | Role and Responsibilities |
 |---|---|
-| [Member 1 name] | Project Leader — Coordinates team activities and monitors project completion. |
-| [Member 2 name] | Develops the ticket classes `Ticket`, `StandardTicket`, `VIPTicket`, and `SeasonPass`. |
-| [Member 3 name] | Develops the `ParkSystem` purchase, wallet, queue, and access functions. |
-| [Member 4 name] | Develops the interface, input handling, and program flow, and helps integrate the classes. |
-| [Member 5 name] | Tests and debugs the system and prepares the documentation, screenshots, and presentation. |
+| [Cris Benjamin G. Landa] | Project Leader — Coordinates team activities and monitors project completion. |
+| [Samuel John D. Retiro] | Develops the ticket classes `Ticket`, `StandardTicket`, `VIPTicket`, and `SeasonPass`. |
+| [Alvin John N. Cabilando] | Develops the `ParkSystem` purchase, wallet, queue, and access functions. |
+| [Angelica B. Marasigan] | Develops the interface, input handling, and program flow, and helps integrate the classes. |
+| [Ashley A. Arceo] | Tests and debugs the system and prepares the documentation, screenshots, and presentation. |
 
 ## OOP Concepts Demonstrated
 
