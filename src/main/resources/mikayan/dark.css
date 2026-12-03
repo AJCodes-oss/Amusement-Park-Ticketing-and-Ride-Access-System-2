@@ -1,0 +1,21 @@
+.root, .combo-box-popup, .date-picker-popup {
+    -park-bg: #141122;
+    -park-surface: #1e1930;
+    -park-raised: #29213f;
+    -park-hover: #352851;
+    -park-line: #393152;
+    -park-line-strong: #66558c;
+    -park-text: #f5efff;
+    -park-muted: #c1b6d4;
+    -park-accent: #c0a5ff;
+    -park-accent-hover: #d2bcff;
+    -park-on-accent: #27134c;
+    -park-success: #9ce4c6;
+    -park-success-bg: #213a36;
+    -park-error: #ffb3cb;
+    -park-error-bg: #422438;
+    -park-vip: #ffb0d4;
+    -park-vip-bg: #41263e;
+    -park-season: #9ce4c6;
+    -park-season-bg: #213a36;
+}

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane fx:id="root" styleClass="app-root" xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1" fx:controller="mikayan.ui.MikayanController">
+    <fx:define><ToggleGroup fx:id="navigation"/></fx:define>
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="11" styleClass="app-bar">
+            <Button fx:id="menuButton" id="menu-button" text="☰" accessibleText="Open navigation"
+                    onAction="#toggleDrawer" styleClass="menu-button"/>
+            <StackPane fx:id="brandIcon" styleClass="brand-icon"/>
+            <Label text="Mikayan" styleClass="brand-name"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <ToggleButton fx:id="themeButton" id="theme-toggle" text="Dark mode"
+                          accessibleText="Dark mode" styleClass="theme-toggle"/>
+        </HBox>
+    </top>
+    <center>
+        <StackPane fx:id="body" alignment="CENTER_LEFT">
+            <HBox>
+                <Region fx:id="drawerSpace"/>
+                <ScrollPane fx:id="scroll" fitToWidth="true" hbarPolicy="NEVER" focusTraversable="false"
+                            minWidth="0" HBox.hgrow="ALWAYS">
+                    <content>
+                        <StackPane alignment="TOP_CENTER" minWidth="0" styleClass="page-frame">
+                            <StackPane fx:id="page" alignment="TOP_CENTER" minWidth="0" maxWidth="1100"/>
+                        </StackPane>
+                    </content>
+                </ScrollPane>
+            </HBox>
+            <Region fx:id="backdrop" id="drawer-backdrop" styleClass="drawer-backdrop"
+                    visible="false" onMouseClicked="#dismissDrawer"/>
+            <VBox fx:id="drawer" id="navigation-drawer" styleClass="drawer" spacing="6" visible="false"
+                  minWidth="272" prefWidth="272" maxWidth="272">
+                <Label text="Park operations" styleClass="drawer-heading"/>
+                <ToggleButton fx:id="tickets" id="nav-tickets" text="Tickets" toggleGroup="$navigation"
+                              maxWidth="Infinity" styleClass="drawer-link" onAction="#showTickets"/>
+                <ToggleButton fx:id="wallet" id="nav-wallet" text="Wallet" toggleGroup="$navigation"
+                              maxWidth="Infinity" styleClass="drawer-link" onAction="#showWallet"/>
+                <ToggleButton fx:id="gate" id="nav-gate" text="Gate Access" toggleGroup="$navigation"
+                              maxWidth="Infinity" styleClass="drawer-link" onAction="#showGate"/>
+                <ToggleButton fx:id="queues" id="nav-queues" text="Queues" toggleGroup="$navigation"
+                              maxWidth="Infinity" styleClass="drawer-link" onAction="#showQueues"/>
+                <ToggleButton fx:id="reports" id="nav-reports" text="Reports" toggleGroup="$navigation"
+                              maxWidth="Infinity" styleClass="drawer-link" onAction="#showReports"/>
+            </VBox>
+        </StackPane>
+    </center>
+    <bottom>
+        <VBox fx:id="saveNotice" spacing="6" styleClass="save-notice" visible="false" managed="false">
+            <Label fx:id="saveMessage" wrapText="true" minWidth="0" styleClass="save-message"/>
+            <Button fx:id="retrySave" text="Retry save" styleClass="secondary"/>
+        </VBox>
+    </bottom>
+</BorderPane>
